@@ -1,7 +1,14 @@
 # piRNAi-DB: A collection of *C.elegans* piRNA interference (piRNAi) targets
+
+> **Part of the piRNAi project** (Priyadarshini *et al.*, 2022, Nature Methods 19:187-194, [doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z)).
+> This is the **first, BLAST-based method** for finding unique 20-mers. The database of the current app was made with an exhaustive Hamming-distance search
+> ([CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments)); the app and an overview of all the repositories are in
+> [piRNAi](https://github.com/christianfj/piRNAi). This copy was archived for the scientific record by Christian Frøkjær-Jensen (<christianfj@gmail.com>); the
+> pipeline code is unchanged, only links in this README were updated (the old ones pointed to a retired address and to repositories of the original author).
+> The WormBase FTP address below could not be checked automatically.
 Piwi-interacting RNAs, or simply piRNAs, are a class of small RNAs (21 nucleotides long) that are active in the germline and aid to the regulation of gene expression. One of the mechanisms by which they can perfom this control is by targeting cytosolic mRNA transcripts. While it remains unclear which are the precise rules governing this targeting [[1](https://science.sciencemag.org/content/359/6375/587),[2](https://www.sciencedirect.com/science/article/pii/S009286741830117X)], it's quite clear that the targeting occurs by means Watson-Crick pairing and, therefore, we can assume that by altering the sequence of the piRNAs we can change their targets. Indeed this is the basis for a novel method of germline-specific gene regulation in *C. elegans* denominated piRNA interfence (piRNAi).
 
-This repository contains custom scripts used to find 20-mer sub-sequences of *C. elegans* and *C. briggsae* transcripts that can be used as targets for piRNAi based on a BLAST approach which is easy to compute but not completely accurate. For an exhaustive but complete sequence analysis, please check our [implementation](https://github.com/AmhedVargas/CelegansHammingAlignments) based on hamming distance. 
+This repository contains custom scripts used to find 20-mer sub-sequences of *C. elegans* and *C. briggsae* transcripts that can be used as targets for piRNAi based on a BLAST approach which is easy to compute but not completely accurate. For an exhaustive but complete sequence analysis, please check our [implementation](https://github.com/christianfj/CelegansHammingAlignments) based on hamming distance. 
 
 The guide sequences follow the guidelines required for piRNA targeting, those being:
 
@@ -30,7 +37,7 @@ Example_results
 **Please note that due to space limitations we just uploaded one of the resultant outputs of the pipeline. Running the main shell scripts should recreate this and all other files used for piRNAi target identification** 
 
 ## Shiny implementation
-Each resultant bed file was treated to be incorporated into the [piRNAi app](https://wormbuilder.dev/piRNAi/). The full description of how the files were prepared and the shinny app implemented can be found [here](https://github.com/AmhedVargas/piRNAi_v2). 
+Each resultant bed file was treated to be incorporated into the [piRNAi app](https://www.wormbuilder.org/piRNAi/). The full description of how the files were prepared and the shinny app implemented can be found [here](https://github.com/christianfj/piRNAi). 
 
 ## Note on finding the uniqueness of each sequence
 Finding words a defined length that appear once in a text is a trivial matter in computation; and so it's the case of finding sequences of n base pairs (k-mer) appearing once in a genome. However, the inclusion of mis-matches makes the number of computations required to solve this problem grow exponentially [[3]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7244195) making almost impossible to use a deterministic approach. For this reason, our pipeline used back and forth euristic and deterministic methods to come up with the list of uniquely targeting piRNAi sequences (see below).
