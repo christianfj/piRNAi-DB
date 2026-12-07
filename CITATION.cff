@@ -13,6 +13,14 @@ authors:
     email: "christianfj@gmail.com"
 license: GPL-3.0-only
 repository-code: "https://github.com/christianfj/piRNAi-DB"
+doi: 10.5281/zenodo.24916170
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24916171
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24916170
+    description: "All versions (always the latest)"
 abstract: >-
   Shell and Perl pipelines that find 20-mers of C. elegans and C. briggsae transcripts that are unique in the genome allowing 0 to 5 mismatches, using BLAST and bwa. The first method used for the piRNAi target database; superseded by an exhaustive Hamming-distance search (CelegansHammingAlignments).
 preferred-citation:

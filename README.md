@@ -56,3 +56,10 @@ Finding words a defined length that appear once in a text is a trivial matter in
 - Map them back to the genome to get coordinates and repeat the procedure once again until we have iterated for 5 mismatches.
 8. Finally, the resultant bed or fasta file can be filtered for GC content if needed.
 
+## Citation
+Please cite the paper: Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M., Gu, S.G. and Frøkjær-Jensen, C. *Reprogramming the piRNA pathway for multiplexed and
+transgenerational gene silencing in C. elegans.* Nat Methods 19, 187-194 (2022). [doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z).
+
+To cite the software itself (the archived code, with its metadata):
+* version 1.0.0 (released 2026-12-07): [10.5281/zenodo.24916171](https://doi.org/10.5281/zenodo.24916171)
+* all versions (this DOI always points to the latest): [10.5281/zenodo.24916170](https://doi.org/10.5281/zenodo.24916170)
